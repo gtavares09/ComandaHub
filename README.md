@@ -6,7 +6,7 @@
 
 Kanban de pedidos, tela da cozinha, caixa, estoque com ficha técnica, clientes e fidelidade, relatório de lucro por canal e cardápio online, tudo com isolamento por loja e controle de acesso por perfil.
 
-[![CI](https://github.com/Tavares03/ComandaHub/actions/workflows/ci.yml/badge.svg)](https://github.com/Tavares03/ComandaHub/actions/workflows/ci.yml)
+[![CI](https://github.com/gtavares09/ComandaHub/actions/workflows/ci.yml/badge.svg)](https://github.com/gtavares09/ComandaHub/actions/workflows/ci.yml)
 ![Angular](https://img.shields.io/badge/Angular-18-DD0031?logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
@@ -169,7 +169,7 @@ stateDiagram-v2
 ### Opção 1: Docker (recomendado)
 
 ```bash
-git clone https://github.com/Tavares03/ComandaHub.git
+git clone https://github.com/gtavares09/ComandaHub.git
 cd ComandaHub
 cp .env.example .env
 ```
